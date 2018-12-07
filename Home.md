@@ -10,6 +10,14 @@ _Here one can find the documented, short history of the programming utilized my 
 ## ☠Version 1.0☠
 Date of Completion : October 16th 2018
 ### Added code that really works!
+
+_Works with 2 DC moters, and 1 Servo_
+
+### What does it do?
+
+* Allows the robot to drive straight perfectly
+* Has Servo Movement but it only keeps moving until it has turned roughly 40+ Degrees
+
 `
 
     private ElapsedTime runtime = new ElapsedTime();
